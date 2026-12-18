@@ -1,6 +1,6 @@
 # Atlas
 
-A full-stack platform for uploading datasets, training ML models, testing predictions, and monitoring everything through a live dashboard — built as a placement portfolio project demonstrating full-stack engineering, REST API design, relational database design, and applied data structures & algorithms.
+HI A full-stack platform for uploading datasets, training ML models, testing predictions, and monitoring everything through a live dashboard — built as a placement portfolio project demonstrating full-stack engineering, REST API design, relational database design, and applied data structures & algorithms.
 
 **Live app:** [atlas-kappa-sooty.vercel.app](https://atlas-kappa-sooty.vercel.app/)
 **Backend API docs:** [atlas-backend-ijck.onrender.com/docs](https://atlas-backend-ijck.onrender.com/docs)
